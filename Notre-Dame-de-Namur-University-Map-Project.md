@@ -24,3 +24,6 @@ The features present in this map:
 12. Key Locations- Visitors should be able to scroll through a static list of critical locations.
 13. FAQs- Visitors should be able to find infromation regarding frequently asked questions (i.e. How to access and troubleshoot Wifi, How to gain access to the Gym, When are Chapel Services, etc.)
 14. Documents- Visitors should be able to access PDF versions of common student documents (i.e. registration, add/drop, atriculation, etc.)
+
+List of locations to be accessed by special buttons
+
