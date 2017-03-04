@@ -74,7 +74,7 @@ function pressBtnCampus() {
     }
 
 Sample JSon Code for a University Location:
-{
+    {
                 "type": "Feature",
                 "properties": {
                     "title": "Cuvilly Hall",
@@ -89,23 +89,7 @@ Sample JSon Code for a University Location:
                     "type": "Point"
                 }
             },
-
-Sample Code for a Park Location:
-{
-      "type": "Feature",
-      "properties": {
-        "title": "Grant Park",
-        "description": "A downtown park that is the site of many of Chicago's favorite festivals and events"
-      },
-      "geometry": {
-        "coordinates": [
-          -87.619185,
-          41.876367
-        ],
-        "type": "Point"
-      }
-    }
-
+    
 List of files used to make the project:
 map4Test.html
 chicago-parks.geojson
