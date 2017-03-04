@@ -58,3 +58,19 @@ Catalog of Featured Locations
 36. Walter Gleason Gym
 37. Weigand Gallery
 38. Writing Center
+
+List of files used to make the project:
+map4Test.html
+chicago-parks.geojson
+ndnuLocations.geojson
+customIcons
+auto-complete.css
+default.css
+mapTest.css
+auto-complete.js
+auto-complete.min.js
+locationSearch.js
+mapbox.js
+modalFunctions.js
+require.js
+session.js
