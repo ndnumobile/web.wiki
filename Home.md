@@ -91,16 +91,11 @@ function pressBtnCampus() {
     }
 
 An example of the CSS Code used to change the structure and features of the website:
-
 #navbar-white.navbar-default .navbar-nav>li>ul>li>a:hover{
     color:#006699;
     background-color:gold; /*Hovering with gold color*/
 }
-#navbar-white.navbar-default .navbar-nav>li>ul>li>a:focus{
-    color:#889911;
-    background-color:#006699;
-}
-  
+
 List of files used to make the project:
 map4Test.html
 chicago-parks.geojson
