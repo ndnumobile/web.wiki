@@ -111,3 +111,6 @@ mapbox.js
 modalFunctions.js
 require.js
 session.js
+
+How the website looks currently:
+![My Unicorn](/Users/GregYakovlev3/Desktop/NDNUMapPicture.jpg).
