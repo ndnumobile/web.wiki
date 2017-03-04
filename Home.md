@@ -100,7 +100,7 @@ An example of the CSS Code used to change the structure and features of the webs
     color:#889911;
     background-color:#006699;
 }
-    
+  
 List of files used to make the project:
 map4Test.html
 chicago-parks.geojson
