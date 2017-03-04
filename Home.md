@@ -59,6 +59,20 @@ Catalog of Featured Locations
 37. Weigand Gallery
 38. Writing Center
 
+Sample function which leads to the location being marked on map:
+function pressBtnCampus() {
+        var z = document.getElementById('location5').innerHTML;
+
+		if(z == "Campus Center")
+		{
+        	map.flyTo({center: [-122.284934,37.517124],speed: 0.3});
+        	var popup = new mapboxgl.Popup({closeOnClick: true})
+        	.setLngLat([-122.284934,37.517124])
+        	.setHTML('<h3>Campus Center</h3><p>The Campus center is comprised of the Academic Success Center, Admissions Office, International Student Office, and Student Life and Leadership Office</p>')
+        	.addTo(map);
+        }
+    }
+
 List of files used to make the project:
 map4Test.html
 chicago-parks.geojson
@@ -74,3 +88,4 @@ mapbox.js
 modalFunctions.js
 require.js
 session.js
+
