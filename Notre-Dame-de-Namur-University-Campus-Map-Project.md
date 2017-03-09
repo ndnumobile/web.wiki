@@ -5,15 +5,15 @@ NDNUMobile/Web Project
 The main goal of this project was to create a map of the Notre Dame de Namur University at Belmont, California for prospective students and university workers, and such map shall feature icons leading to location descriptions, a list of locations with buttons leading to locations on the university, use of Mapbox to limit the university area covered to certain limits, links to university documents, zoom feature, searching bar. This map would greatly enlighten students and visitors about the locations and features of the university and improve maneuverability. 
 
 List of Project Files:
-MapTest4.html- file containing the basic structure of the NDNU map website in HTML Code.
-MapTest.css- file containing the color structures and layouts in CSS code for the mapTest4.html file.
-AutoComplete.css- css stylesheet for the auto-complete feature in the searchBar.
-Default.css- css stylesheet for setting the structure of the header, footer and modal.
-MapBox.js- Javascript file containing the functions for finding locations after pressing a button or the searching function is contained which gives you location after typing it in the search bar. Json variable containing the many locations and their respective details is also included.
-CustomIcons- a directory containing icon images for each location.
-NDNUPictures- a directory containing pictures of the locations themselves.
-Require.js- javascript file containing functions for managing modules.
-ModalFunctions.js- javascript file containing functions for closing modals on reset or closing windows. Closes the welcoming modal if the user chooses so, welcome modal is displayed if the person clicks on welcome button.
+* MapTest4.html- file containing the basic structure of the NDNU map website in HTML Code.
+* MapTest.css- file containing the color structures and layouts in CSS code for the mapTest4.html file.
+* AutoComplete.css- css stylesheet for the auto-complete feature in the searchBar.
+* Default.css- css stylesheet for setting the structure of the header, footer and modal.
+* MapBox.js- Javascript file containing the functions for finding locations after pressing a button or the searching function is contained which gives you location after typing it in the search bar. Json variable containing the many locations and their respective details is also included.
+* CustomIcons- a directory containing icon images for each location.
+* NDNUPictures- a directory containing pictures of the locations themselves.
+* Require.js- javascript file containing functions for managing modules.
+* ModalFunctions.js- javascript file containing functions for closing modals on reset or closing windows. Closes the welcoming modal if the user chooses so, welcome modal is displayed if the person clicks on welcome button.
 
 List of Featured Locations
 1. Academic Success Center
