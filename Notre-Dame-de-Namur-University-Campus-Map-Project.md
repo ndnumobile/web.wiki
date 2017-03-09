@@ -11,48 +11,47 @@ List of Project Files:
 * Default.css- css stylesheet for setting the structure of the header, footer and modal.
 * MapBox.js- Javascript file containing the functions for finding locations after pressing a button or the searching function is contained which gives you location after typing it in the search bar. Json variable containing the many locations and their respective details is also included.
 * CustomIcons- a directory containing icon images for each location.
-* Require.js- javascript file containing functions for managing modules. Related to AutoComplete.
 * ModalFunctions.js- javascript file containing functions for closing modals on reset or closing windows. Closes the welcoming modal if the user chooses so, welcome modal is displayed if the person clicks on welcome button.
 
 List of Featured Locations
-1. 1. Academic Success Center
-1. 2. Administration
-1. 3. Bookstore
-1. 4. Business Office
-1. 5. Cafeteria
-1. 6. Campus Center
-1. 7. Career Services
-1. 8. Center for Spirituality
-1. 9. Counseling and Health Services
-1. 10. Cunningham Chapel Annex
-1. 11. Civilly Hall
-1. 12. Dean of Students/Student Affairs
-1. 13. Financial Aid
-1. 14. Gavin Hall
-1. 15. Housing
-1. 16. Human Resources
-1. 17. International Student Office
-1. 18. Julie Billiard Hall
-1. 19. Koret Athletic Field
-1. 20. Library Lawn
-1. 21. Madison Art Center
-1. 22. New Hall
-1. 23. Office of Diversity
-1. 24. Ralston Hall Mansion
-1. 25. Registrar
-1. 26. Sister Dorothy Stang Center
-1. 27. Saint Joseph Hall
-1. 28. Saint Mary's Hall
-1. 29. Student Life and Leadership Office
-1. 30. Tabard Inn
-1. 31. Tube Center
-1. 32. The Apartments
-1. 33. The Carl and Celia Berta Gellert Library
-1. 34. The Quad
-1. 35. Toso Residence (Compiegne)
-1. 36. Walter Gleason Gym
-1. 37. Weigand Gallery
-1. 38. Writing Center
+* 1. Academic Success Center
+* 2. Administration
+* 3. Bookstore
+* 4. Business Office
+* 5. Cafeteria
+* 6. Campus Center
+* 7. Career Services
+* 8. Center for Spirituality
+* 9. Counseling and Health Services
+* 10. Cunningham Chapel Annex
+* 11. Civilly Hall
+* 12. Dean of Students/Student Affairs
+* 13. Financial Aid
+* 14. Gavin Hall
+* 15. Housing
+* 16. Human Resources
+* 17. International Student Office
+* 18. Julie Billiard Hall
+* 19. Koret Athletic Field
+* 20. Library Lawn
+* 21. Madison Art Center
+* 22. New Hall
+* 23. Office of Diversity
+* 24. Ralston Hall Mansion
+* 25. Registrar
+* 26. Sister Dorothy Stang Center
+* 27. Saint Joseph Hall
+* 28. Saint Mary's Hall
+* 29. Student Life and Leadership Office
+* 30. Tabard Inn
+* 31. Tube Center
+* 32. The Apartments
+* 33. The Carl and Celia Berta Gellert Library
+* 34. The Quad
+* 35. Toso Residence (Compiegne)
+* 36. Walter Gleason Gym
+* 37. Weigand Gallery
+* 38. Writing Center
 
 Sample JSON function which describes a university location:
     {
