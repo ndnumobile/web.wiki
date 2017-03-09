@@ -2,6 +2,8 @@ Welcome to the web wiki!
 
 NDNUMobile/Web Project
 
+The main goal of this project was to create a map of the Notre Dame de Namur University at Belmont, California for prospective students and university workers, and such map shall feature icons leading to location descriptions, a list of locations with buttons leading to locations on the university, use of Mapbox to limit the university area covered to certain limits, links to university documents, zoom feature, searching bar. This map would greatly enlighten students and visitors about the locations and features of the university and improve maneuverability. 
+
 Campus Guide Requirements
 
 1. Campus Guide- Visitors should be presented with a map of the NDNU campus.
