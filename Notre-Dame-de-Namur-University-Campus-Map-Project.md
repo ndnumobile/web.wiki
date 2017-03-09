@@ -85,26 +85,10 @@ function pressBtnCampus() {
     }
 
 An example of the CSS Code used to change the structure and features of the website:
-#navbar-white.navbar-default .navbar-nav>li>ul>li>a:hover{
-    color:#006699;
-    background-color:gold; /*Hovering with gold color*/
-}
-
-List of files used to make the project:
-map4Test.html
-chicago-parks.geojson
-ndnuLocations.geojson
-customIcons
-auto-complete.css
-default.css
-mapTest.css
-auto-complete.js
-auto-complete.min.js
-locationSearch.js
-mapbox.js
-modalFunctions.js
-require.js
-session.js
+`#navbar-white.navbar-default .navbar-nav>li>ul>li>a:hover{`
+    `color:#006699;`
+    `background-color:gold; /*Hovering with gold color*/`
+`}`
 
 New additions to the Json file with pictures and videos integrated.
 `{`
