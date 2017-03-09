@@ -54,6 +54,7 @@ List of Featured Locations
 * 38. Writing Center
 
 Sample JSON function which describes a university location:
+
 `    {`
                 `"type": "Feature",`
                 `"properties": {`
@@ -85,6 +86,7 @@ function pressBtnCampus() {
     }
 
 An example of the CSS Code used to change the structure and features of the website:
+
 `#navbar-white.navbar-default .navbar-nav>li>ul>li>a:hover{`
     `color:#006699;`
     `background-color:gold; /*Hovering with gold color*/`
