@@ -55,7 +55,7 @@ List of Featured Locations
 * 37. Weigand Gallery
 * 38. Writing Center
 
-# Javascript function for the opening of the Welcoming Modal: 
+Javascript function for the opening of the Welcoming Modal: 
 `openWelcomeModal.onclick = function(){`
     `modalopen.innerHTML = '<div id="modalContent" class="modal-content2 autoModal ">'`
 
