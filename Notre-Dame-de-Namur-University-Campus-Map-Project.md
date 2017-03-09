@@ -107,20 +107,20 @@ require.js
 session.js
 
 New additions to the Json file with pictures and videos integrated.
-{
-                "type": "Feature",
-                "properties": {
-                    "title": "Cafeteria",
-                    "description": "Our cafeteria provides a variety of meals and snacks prepared by Bon Appetit. There are vegetarian, vegan, and gluten-free options.",
-                    "image": "./img/placeholder.gif",
-                    "audio": "./audio/PinkNoise_15min.mp3",
-                    "history": "Test test test",
-                    "video": "https://www.youtube.com/embed/wcF3hWxleFg",
-                    "icon": "./customIcons/forkAndKnife.svg",
-                    "iconSize":[25,25]
-                },
-                "geometry": {
-                    "coordinates": [-122.285235,37.517219],
-                    "type": "Point"
-                }
-            }
+`{`
+                `"type": "Feature",`
+                `"properties": {`
+                    `"title": "Cafeteria",`
+                    `"description": "Our cafeteria provides a variety of meals and snacks prepared by Bon Appetit. There are vegetarian, vegan, and gluten-free options.",`
+                    `"image": "./img/placeholder.gif",`
+                    `"audio": "./audio/PinkNoise_15min.mp3",`
+                    `"history": "Test test test",`
+                    `"video": "https://www.youtube.com/embed/wcF3hWxleFg",`
+                    `"icon": "./customIcons/forkAndKnife.svg",`
+                    `"iconSize":[25,25]`
+                `},`
+                `"geometry": {`
+                    `"coordinates": [-122.285235,37.517219],`
+                    `"type": "Point"`
+                `}`
+            `}`
