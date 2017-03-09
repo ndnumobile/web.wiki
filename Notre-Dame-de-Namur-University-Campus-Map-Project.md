@@ -93,6 +93,7 @@ An example of the CSS Code used to change the structure and features of the webs
 `}`
 
 New additions to the Json file with pictures and videos integrated.
+
 `{`
                 `"type": "Feature",`
                 `"properties": {`
