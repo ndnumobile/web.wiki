@@ -55,6 +55,30 @@ List of Featured Locations
 * 37. Weigand Gallery
 * 38. Writing Center
 
+# Javascript function for the opening of the Welcoming Modal: 
+`openWelcomeModal.onclick = function(){`
+    `modalopen.innerHTML = '<div id="modalContent" class="modal-content2 autoModal ">'`
+
+                `+'<div class="modal-header2 autoModal">'`
+                    `+'<div class= "modal-image2"><img src="http://i.imgur.com/A35ss2e.png" alt="argo"></div>'`
+                    `+'<div class="modal-title2">Welcome to the NDNU Campus Tour!</div>'`
+                    `+'<span onClick="ribbonClose()" class="close2">&times;</span>'`
+                `+'</div>'`
+
+                `+'<div id="modalPrime" class="modal-body2 autoModal">'`
+                    `+'<h4>This is an interactive map.</h4>'`
+                    `+'<p><u>Helpful Hints</u></p>'`
+                    `+'<p2><span class="glyphicon glyphicon-check"></span>  Use the search bar above to search for a location, or click on map locations for a popup description.<br> <span class="glyphicon glyphicon-check"></span> Use the navigation menu in the upper left corner to see a list of campus buildings, find printable school documents or browse FAQ\'s.<br><span class="glyphicon glyphicon-check"></span> To close a popup window: click the close button in the top right, or click anywhere on the map. </p2>'`
+                `+'</div>'`
+                `+'<div class="modal-footer2 autoModal">'`
+                `+'</div>'`
+            `+'</div>';`
+    `modalopen.className = "modal2 autoModal";`
+    `modalopen.style.display = "block";`
+
+    `$("#wrapper").toggleClass("toggled");`
+`}`
+
 Sample JSON function which describes a university location:
 
 `    {`
