@@ -12,6 +12,8 @@ List of Project Files:
 * MapBox.js- Javascript file containing the functions for finding locations after pressing a button or the searching function is contained which gives you location after typing it in the search bar. Json variable containing the many locations and their respective details is also included.
 * CustomIcons- a directory containing icon images for each location.
 * ModalFunctions.js- javascript file containing functions for closing modals on reset or closing windows. Closes the welcoming modal if the user chooses so, welcome modal is displayed if the person clicks on welcome button.
+* AutoComplete.js- javascript file used for autocomplete function for the search Bar.
+* locationSearch.js- javascript file used to complete searches with the advanced-demo selector.
 
 List of Featured Locations
 * 1. Academic Success Center
