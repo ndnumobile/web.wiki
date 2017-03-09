@@ -54,21 +54,21 @@ List of Featured Locations
 * 38. Writing Center
 
 Sample JSON function which describes a university location:
-    {
-                "type": "Feature",
-                "properties": {
-                    "title": "Cuvilly Hall",
-                    "description": "Cuvilly Hall houses a minority of classrooms. It is located up the hill from Ralston Manor and the Weigand Gallery.",
-                    "image": "https://www.youtube.com/embed/0oiWSImRNEw",
-                    "history": "Named after a small village in Picardy, France, where St. Julie Billiart was Born in 1751.",
-                    "video": "https://www.youtube.com/embed/wcF3hWxleFg",
-                    "icon": "https://upload.wikimedia.org/wikipedia/commons/8/87/Google_Chrome_icon_(2011).png"
-                },
-                "geometry": {
-                    "coordinates": [-122.287009,37.517927],
-                    "type": "Point"
-                }
-            },
+`    {`
+                `"type": "Feature",`
+                `"properties": {`
+                    `"title": "Cuvilly Hall",`
+                    `"description": "Cuvilly Hall houses a minority of classrooms. It is located up the hill from Ralston Manor and the Weigand Gallery.",`
+                    `"image": "https://www.youtube.com/embed/0oiWSImRNEw",`
+                    `"history": "Named after a small village in Picardy, France, where St. Julie Billiart was Born in 1751.",`
+                    `"video": "https://www.youtube.com/embed/wcF3hWxleFg",`
+                    `"icon": "https://upload.wikimedia.org/wikipedia/commons/8/87/Google_Chrome_icon_(2011).png"`
+                `},`
+                `"geometry": {`
+                    `"coordinates": [-122.287009,37.517927],`
+                    `"type": "Point"`
+                `}`
+            `},`
 
 Sample function which leads to the location being marked on map:
 function pressBtnCampus() {
