@@ -108,9 +108,6 @@ modalFunctions.js
 require.js
 session.js
 
-How the website looks currently:
-![My Unicorn](/Users/GregYakovlev3/Desktop/NDNUMapPicture.jpg).
-
 New additions to the Json file with pictures and videos integrated.
 {
                 "type": "Feature",
