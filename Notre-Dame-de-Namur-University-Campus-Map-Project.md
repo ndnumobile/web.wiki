@@ -19,7 +19,26 @@ Campus Guide Requirements
 13. FAQs- Visitors should be able to find infromation regarding frequently asked questions (i.e. How to access and troubleshoot Wifi, How to gain access to the Gym, When are Chapel Services, etc.)
 14. Documents- Visitors should be able to access PDF versions of common student documents (i.e. registration, add/drop, atriculation, etc.)
 
-Catalog of Featured Locations
+Technical Details
+1. Campus Guide- Dynamic web page infrastructure with HTML, CSS, JavaScript, ReactJS, Angular, Bootstrap.
+2. Initial Introduction Modal- On initial visit the user should be presented with a multimedia model welcoming them and providing basic how to use the site information.
+3. Display Initial Introduction Modal Once- Browser localStorage used to track presentation of the Initial introduction modal, and prevent display on subsequent visits.
+4. Campus Map- A fixed map pallet of the NDNU campus with Location Catalog values as map points. Center button to bring back to campus.
+5. 3 Level Zoom- Three-tier zoom that allows for Campus to Building to Room zoom levels.
+6. Map 3D- 3 Dimensional Maps
+7. Location Search- A web-based inventory object (no database) to retain all key locations and meta-data.
+8. Simple Search- A simple exact match mechanism to match location catalog keywords to the location id.
+9. Location Catalog Entry- Catalog entry should contain the following meta-data elements: unique id, name (text), description (text area), search keywords (comma separated text), static image location, video location, sub-feature references (for parent-child association).
+10. Auto-Complete Search- ReactJS auto-complete function with UI elements to augment the simple search.
+11. Auto-Suggest Search- ReactJS auto-suggest function with UI elements to augment the simple search.
+12. Building Display Modal- A modal display framework which dynamically adusts the content displayed based on the location id specified.
+13. Building Details Display Modal- A modal display framework which dynamically adusts the content displayed based on the parent id specified.
+14. Navigation Drawer- A default collapsed navigation drawer which explodes on selection to cover 25% of the left vertical realestate.
+15. Key Locations- A sub-section within the Navigation Drawer which displays a static list of pre-defined critical locations, with the ability to scroll thru them vertically.
+16. FAQ Sub-Component- A sub-menu which explodes further on selection, and displays available FAQ's by topic description. On selection this should display information in modal.
+17. Document Sub-Component- A sub-menu which explodes further on selection, and displays available Document links.
+
+List of Featured Locations
 1. Academic Success Center
 2. Administration
 3. Bookstore
