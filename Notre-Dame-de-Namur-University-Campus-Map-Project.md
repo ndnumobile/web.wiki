@@ -4,41 +4,16 @@ NDNUMobile/Web Project
 
 The main goal of this project was to create a map of the Notre Dame de Namur University at Belmont, California for prospective students and university workers, and such map shall feature icons leading to location descriptions, a list of locations with buttons leading to locations on the university, use of Mapbox to limit the university area covered to certain limits, links to university documents, zoom feature, searching bar. This map would greatly enlighten students and visitors about the locations and features of the university and improve maneuverability. 
 
-Campus Guide Requirements
-
-1. Campus Guide- Visitors should be presented with a map of the NDNU campus.
-2. Initial Information Modal- Visitors should be able to zoom in on the campus map to view building level information, and zoom out to view the entire campus.
-3. Campus Map- Visitors should be presented with a map of the NDNU campus.
-4. Map Zoom- Visitors should be able to zoom in on the campus map to view building level information, and zoom out to view the entire campus.
-5. Location Search- Allow searching of the NDNU campus for buiding locations, and points of interest.
-6. Main catalog of locations- Maintain a respository of all NDNU buildings, key points of interest, along with all relevant meta-data (i.e. images, videos, audio files, descriptions, etc.)
-7. Auto-complete search- Visitors should be presented with relevant search terms to resolve their partial entries.
-8. Auto-suggest search- Visitors should be presented with relevant search locations as they type.
-9. Building selection- Either thru search, or by selecting a location indicator on the map, a visitor should be presented with an image/video of the selected building, and pertinent information about the location.
-10. Building details- While viewing a building, visitors should be able to identify key rooms and offices within that building.
-11. Navigation (hamburger features)- Visitors should be able access a menu which offers manual selection of key locations, and various helpful resources.
-12. Key locations- Visitors should be able to scroll through a static list of critical locations.
-13. FAQs- Visitors should be able to find infromation regarding frequently asked questions (i.e. How to access and troubleshoot Wifi, How to gain access to the Gym, When are Chapel Services, etc.)
-14. Documents- Visitors should be able to access PDF versions of common student documents (i.e. registration, add/drop, atriculation, etc.)
-
-Technical Details
-1. Campus Guide- Dynamic web page infrastructure with HTML, CSS, JavaScript, ReactJS, Angular, Bootstrap.
-2. Initial Introduction Modal- On initial visit the user should be presented with a multimedia model welcoming them and providing basic how to use the site information.
-3. Display Initial Introduction Modal Once- Browser localStorage used to track presentation of the Initial introduction modal, and prevent display on subsequent visits.
-4. Campus Map- A fixed map pallet of the NDNU campus with Location Catalog values as map points. Center button to bring back to campus.
-5. 3 Level Zoom- Three-tier zoom that allows for Campus to Building to Room zoom levels.
-6. Map 3D- 3 Dimensional Maps
-7. Location Search- A web-based inventory object (no database) to retain all key locations and meta-data.
-8. Simple Search- A simple exact match mechanism to match location catalog keywords to the location id.
-9. Location Catalog Entry- Catalog entry should contain the following meta-data elements: unique id, name (text), description (text area), search keywords (comma separated text), static image location, video location, sub-feature references (for parent-child association).
-10. Auto-Complete Search- ReactJS auto-complete function with UI elements to augment the simple search.
-11. Auto-Suggest Search- ReactJS auto-suggest function with UI elements to augment the simple search.
-12. Building Display Modal- A modal display framework which dynamically adusts the content displayed based on the location id specified.
-13. Building Details Display Modal- A modal display framework which dynamically adusts the content displayed based on the parent id specified.
-14. Navigation Drawer- A default collapsed navigation drawer which explodes on selection to cover 25% of the left vertical realestate.
-15. Key Locations- A sub-section within the Navigation Drawer which displays a static list of pre-defined critical locations, with the ability to scroll thru them vertically.
-16. FAQ Sub-Component- A sub-menu which explodes further on selection, and displays available FAQ's by topic description. On selection this should display information in modal.
-17. Document Sub-Component- A sub-menu which explodes further on selection, and displays available Document links.
+List of Project Files:
+1. mapTest4.html- file containing the basic structure of the NDNU map website in HTML Code.
+2. mapTest.css- file containing the color structures and layouts in CSS code for the mapTest4.html file.
+3. autoComplete.css- css stylesheet for the auto-complete feature in the searchBar.
+4. default.css- css stylesheet for setting the structure of the header, footer and modal.
+5. mapBox.js- Javascript file containing the functions for finding locations after pressing a button or the searching function is contained which gives you location after typing it in the search bar. Json variable containing the many locations and their respective details is also included.
+6. CustomIcons- a directory containing icon images for each location.
+7. NDNUPictures- a directory containing pictures of the locations themselves.
+8. require.js- javascript file containing functions for managing modules.
+9. modalFunctions.js- javascript file containing functions for closing modals on reset or closing windows. Closes the welcoming modal if the user chooses so, welcome modal is displayed if the person clicks on welcome button.
 
 List of Featured Locations
 1. Academic Success Center
