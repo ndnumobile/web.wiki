@@ -16,44 +16,44 @@ List of Project Files:
 * locationSearch.js- javascript file used to complete searches with the advanced-demo selector.
 
 List of Featured Locations
-* 1. Academic Success Center
-* 2. Administration
-* 3. Bookstore
-* 4. Business Office
-* 5. Cafeteria
-* 6. Campus Center
-* 7. Career Services
-* 8. Center for Spirituality
-* 9. Counseling and Health Services
-* 10. Cunningham Chapel Annex
-* 11. Civilly Hall
-* 12. Dean of Students/Student Affairs
-* 13. Financial Aid
-* 14. Gavin Hall
-* 15. Housing
-* 16. Human Resources
-* 17. International Student Office
-* 18. Julie Billiard Hall
-* 19. Koret Athletic Field
-* 20. Library Lawn
-* 21. Madison Art Center
-* 22. New Hall
-* 23. Office of Diversity
-* 24. Ralston Hall Mansion
-* 25. Registrar
-* 26. Sister Dorothy Stang Center
-* 27. Saint Joseph Hall
-* 28. Saint Mary's Hall
-* 29. Student Life and Leadership Office
-* 30. Tabard Inn
-* 31. Tube Center
-* 32. The Apartments
-* 33. The Carl and Celia Berta Gellert Library
-* 34. The Quad
-* 35. Toso Residence (Compiegne)
-* 36. Walter Gleason Gym
-* 37. Weigand Gallery
-* 38. Writing Center
+*    1. Academic Success Center
+*    2. Administration
+*    3. Bookstore
+*    4. Business Office
+*    5. Cafeteria
+*    6. Campus Center
+*    7. Career Services
+*    8. Center for Spirituality
+*    9. Counseling and Health Services
+*    10. Cunningham Chapel Annex
+*    11. Civilly Hall
+*    12. Dean of Students/Student Affairs
+*    13. Financial Aid
+*    14. Gavin Hall
+*    15. Housing
+*    16. Human Resources
+*    17. International Student Office
+*    18. Julie Billiard Hall
+*    19. Koret Athletic Field
+*    20. Library Lawn
+*    21. Madison Art Center
+*    22. New Hall
+*    23. Office of Diversity
+*    24. Ralston Hall Mansion
+*    25. Registrar
+*    26. Sister Dorothy Stang Center
+*    27. Saint Joseph Hall
+*    28. Saint Mary's Hall
+*    29. Student Life and Leadership Office
+*    30. Tabard Inn
+*    31. Tube Center
+*    32. The Apartments
+*    33. The Carl and Celia Berta Gellert Library
+*    34. The Quad
+*    35. Toso Residence (Compiegne)
+*    36. Walter Gleason Gym
+*    37. Weigand Gallery
+*    38. Writing Center
 
 Javascript function for the opening of the Welcoming Modal: 
 `openWelcomeModal.onclick = function(){`
