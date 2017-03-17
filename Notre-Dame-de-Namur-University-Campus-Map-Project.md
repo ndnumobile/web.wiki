@@ -16,44 +16,44 @@ List of Project Files:
 * locationSearch.js- javascript file used to complete searches with the advanced-demo selector.
 
 List of Featured Locations
-1. *    Academic Success Center
-1. *    Administration
-1. *    Bookstore
-1. *    Business Office
-1. *    Cafeteria
-1. *    Campus Center
-1. *    Career Services
-1. *    Center for Spirituality
-1. *    Counseling and Health Services
-1. *    Cunningham Chapel Annex
-1. *    Cuvilly Hall
-1. *    Dean of Students/Student Affairs
-1. *    Financial Aid
-1. *    Gavin Hall
-1. *    Housing
-1. *    Human Resources
-1. *    International Student Office
-1. *    Julie Billiard Hall
-1. *    Koret Athletic Field
-1. *    Library Lawn
-1. *    Madison Art Center
-1. *    New Hall
-1. *    Office of Diversity
-1. *    Ralston Hall Mansion
-1. *    Registrar
-1. *    Sister Dorothy Stang Center
-1. *    Saint Joseph Hall
-1. *    Saint Mary's Hall
-1. *    Student Life and Leadership Office
-1. *    Tabard Inn
-1. *    Tube Center
-1. *    The Apartments
-1. *    The Carl and Celia Berta Gellert Library
-1. *    The Quad
-1. *    Toso Residence (Compiegne)
-1. *    Walter Gleason Gym
-1. *    Weigand Gallery
-1. *    Writing Center
+1. Academic Success Center
+1. Administration
+1. Bookstore
+1. Business Office
+1. Cafeteria
+1. Campus Center
+1. Career Services
+1. Center for Spirituality
+1. Counseling and Health Services
+1. Cunningham Chapel Annex
+1. Cuvilly Hall
+1. Dean of Students/Student Affairs
+1. Financial Aid
+1. Gavin Hall
+1. Housing
+1. Human Resources
+1. International Student Office
+1. Julie Billiard Hall
+1. Koret Athletic Field
+1. Library Lawn
+1. Madison Art Center
+1. New Hall
+1. Office of Diversity
+1. Ralston Hall Mansion
+1. Registrar
+1. Sister Dorothy Stang Center
+1. Saint Joseph Hall
+1. Saint Mary's Hall
+1. Student Life and Leadership Office
+1. Tabard Inn
+1. Tube Center
+1. The Apartments
+1. The Carl and Celia Berta Gellert Library
+1. The Quad
+1. Toso Residence (Compiegne)
+1. Walter Gleason Gym
+1. Weigand Gallery
+1. Writing Center
 
 Javascript function for the opening of the Welcoming Modal: 
 `openWelcomeModal.onclick = function(){`
