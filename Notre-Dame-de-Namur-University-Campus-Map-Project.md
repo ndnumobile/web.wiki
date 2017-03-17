@@ -53,7 +53,7 @@ List of Featured Locations
 *    35. Toso Residence (Compiegne)
 *    36. Walter Gleason Gym
 *    37. Weigand Gallery
-*    38. Writing Center
+*           38. Writing Center
 
 Javascript function for the opening of the Welcoming Modal: 
 `openWelcomeModal.onclick = function(){`
