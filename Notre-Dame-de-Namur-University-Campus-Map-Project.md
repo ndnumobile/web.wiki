@@ -139,6 +139,7 @@ New additions to the Json file with pictures and videos integrated.
             `}`
 
 New code for showing the buildings on the pictures once one clicks the icon:
+
 `else if(x == "New Hall")`
 `{`
           `map.flyTo({`
