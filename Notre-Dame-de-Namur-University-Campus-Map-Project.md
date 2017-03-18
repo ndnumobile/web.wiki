@@ -176,3 +176,6 @@ New JSON modification with the video associated with respective buildings.
                     `"type": "Point"`
                 `}`
             `},`
+
+NDNU Map how it looks currently:
+![](/Users/GregYakovlev3/Desktop/NDNUMapDetail.png)
