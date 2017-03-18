@@ -151,3 +151,28 @@ New code for showing the buildings on the pictures once one clicks the icon:
                  `+ '<a href="#" onClick="popUpModal(\'' + geojson.features[6].properties.title + '\',\'' +   geojson.features[6].properties.history + '\',\'' + geojson.features[6].properties.video + '\',\'' + geojson.features[6].properties.image  + '\',\'' + geojson.features[6].properties.description + '\')" class="btn btn-primary btn-lg active" role="button" aria-pressed="true">History</a>')`
           `.addTo(map);`
 `}`
+
+New JSON modification with the video associated with respective buildings.
+`var geojson = {`
+        `"type": "FeatureCollection",`
+        `"features": [`
+            `{`
+                `"type": "Feature",`
+                `"properties": {`
+                    `"id": "1",`
+                    `"parentId": "",`
+                    `"locType": "building",`
+                    `"title": "St. Mary Hall",`
+                    `"description": "Saint Mary’s hall houses the majority of classrooms. Newly remodeled, the science and computer labs are located in this building along with public safety, financial aid, the registrar, and the business office.",`
+                    `"image": "./img/stMarys.JPG",`
+                    `"audio": "./audio/stMarysHistory.mp3",`
+                    `"history": "Named for Our Lady, Notre Dame, mother of Jesus Christ.",`
+                    `"video": "https://www.youtube.com/embed/wcF3hWxleFg",`
+                    `"icon": "./customIcons/gradCap.svg",`
+                    `"iconSize":[25,25]`
+                `},`
+                `"geometry": {`
+                    `"coordinates": [-122.2849,37.51675],`
+                    `"type": "Point"`
+                `}`
+            `},`
