@@ -153,7 +153,6 @@ New code for showing the buildings on the pictures once one clicks the icon:
 `}`
 
 New JSON modification with the video associated with respective buildings.
-
 `var geojson = {`
         `"type": "FeatureCollection",`
         `"features": [`
