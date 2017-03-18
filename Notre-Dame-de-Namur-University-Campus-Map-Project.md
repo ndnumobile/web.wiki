@@ -142,9 +142,7 @@ New code for showing the buildings on the pictures once one clicks the icon:
 `else if(x == "New Hall"){`
           `map.flyTo({`
               `center: [-122.285694,37.517938],`
-              `speed: 0.3,`
-
-          `});`
+              `speed: 0.3,`});`
 
           `var popup = new mapboxgl.Popup({closeOnClick: true})`
           `.setLngLat([-122.285694,37.517938])`
