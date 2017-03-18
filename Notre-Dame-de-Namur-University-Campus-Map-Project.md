@@ -139,14 +139,11 @@ New additions to the Json file with pictures and videos integrated.
             `}`
 
 New code for showing the buildings on the pictures once one clicks the icon:
-
 `else if(x == "New Hall"){`
           `map.flyTo({`
               `center: [-122.285694,37.517938],`
               `speed: 0.3,`
-
           `});`
-
           `var popup = new mapboxgl.Popup({closeOnClick: true})`
           `.setLngLat([-122.285694,37.517938])`
           `.setHTML('<h3>' + geojson.features[6].properties.title + '</h3><iframe class="popup-image" allowfullscreen="allowfullscreen" frameborder="0" scrolling="auto" src="' + geojson.features[6].properties.image + '"></iframe><p>' + geojson.features[6].properties.description + '</p><br>'`
