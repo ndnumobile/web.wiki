@@ -154,6 +154,7 @@ function pressBtnCampus() {
 
 `else if(x == "New Hall")`
 `{`
+
           `map.flyTo({`
               `center: [-122.285694,37.517938],`
               `speed: 0.3});`
