@@ -1,10 +1,10 @@
 Welcome to the web wiki!
 
-NDNUMobile/Web Project
+# NDNUMobile/Web Project
 
 The main goal of this project was to create a map of the Notre Dame de Namur University at Belmont, California for prospective students and university workers, and such map shall feature icons leading to location descriptions, a list of locations with buttons leading to locations on the university, use of Mapbox to limit the university area covered to certain limits, links to university documents, zoom feature, searching bar. This map would greatly enlighten students and visitors about the locations and features of the university and improve maneuverability. 
 
-List of Project Files:
+# List of Project Files:
 * MapTest4.html- file containing the basic structure of the NDNU map website in HTML Code.
 * MapTest.css- file containing the color structures and layouts in CSS code for the mapTest4.html file.
 * AutoComplete.css- css stylesheet for the auto-complete feature in the searchBar.
@@ -22,7 +22,7 @@ List of Project Files:
 4. JSON
 5. Mapbox
 
-List of Featured Locations
+# List of Featured Locations
 1. Academic Success Center
 1. Administration
 1. Bookstore
@@ -62,7 +62,7 @@ List of Featured Locations
 1. Weigand Gallery
 1. Writing Center
 
-Javascript function for the opening of the Welcoming Modal: 
+# Javascript function for the opening of the Welcoming Modal: 
 `openWelcomeModal.onclick = function(){`
     `modalopen.innerHTML = '<div id="modalContent" class="modal-content2 autoModal ">'`
 
