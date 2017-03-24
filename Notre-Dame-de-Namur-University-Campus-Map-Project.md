@@ -104,6 +104,10 @@ The main goal of this project was to create a map of the Notre Dame de Namur Uni
                 `}`
             `},`
 
+# JSON File Details allowing the playing of the audio and the video
+`"video": "https://www.youtube.com/embed/wcF3hWxleFg",`
+`"icon": "./customIcons/gradCap.svg",`
+
 # Sample function which leads to the location being marked on map:
 function pressBtnCampus() {
         var z = document.getElementById('location5').innerHTML;
