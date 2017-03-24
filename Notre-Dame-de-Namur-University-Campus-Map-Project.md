@@ -229,6 +229,7 @@ The website is compatible with Spanish language using Google Translate.
 # Auto-complete function allowing from automatic completion of the location name
 
 Uses advanced-demo selector, choices include all the location names, for loop used with the location choices, document gets element by ID and that results in the automatic filling of the location in the search bar.
+
 `var locationSearch = new autoComplete({`
             `selector: '#advanced-demo',`
             `minChars: 1,`
