@@ -179,19 +179,19 @@ New JSON modification with the video associated with respective buildings.
 
 The functions used for linking the NDNU Map to the Documents:
 `<li class="dropdown-submenu">`
-                                    `<a href="#" class="dropdown-sublink">Student Forms<span class="caret"></span></a>`
-                                    `<ul class="dropdown-menu">`
-                                        `<li><a href="http://www.ndnu.edu/human-resources/files/2013/01/employee-handbook.pdf">Employee Handbook</a></li>`
-                                        `<li><a href="http://www.ndnu.edu/human-resources/files/2013/01/faculty-handbook-part-1.pdf">Faculty Handbook</a></li>`
-                                        `<li><a href="http://www.ndnu.edu/human-resources/files/2013/01/part-time-faculty-guidebook.pdf">Part Time Faculty Handbook</a></li>`
-                                        `<li><a href="http://www.ndnu.edu/human-resources/files/2013/01/governance-handbook.pdf">Governance Handbook</a></li>`
-                                        `<li><a href="http://www.ndnu.edu/academics/files/2013/06/add-drop-form.pdf">Add or Drop</a></li>`
-                                        `<li><a href="http://www.ndnu.edu/academics/files/2013/06/request-for-administrative-course-withdrawal.pdf">Withdrawal</a></li>`
-                                        `<li><a href="http://www.ndnu.edu/academics/files/2013/06/application-for-ndnu-certificate.pdf">Application NDNU Certificate</a></li>`
-                                        `<li><a href="http://www.ndnu.edu/academics/files/2013/06/change-of-major-form.pdf">Change of Major</a></li>`
-                                        `<li><a href="http://www.ndnu.edu/academics/files/2013/06/student-registration-form.pdf">Student Registration</a></li>`
-                                        `<li><a href="http://www.ndnu.edu/academics/files/2013/06/transcript-request.pdf">Unofficial Transcript Request</a></li>`
-                                        `<li><a href="http://www.ndnu.edu/academics/files/2013/06/undergraduate-change-of-program-form.pdf">Undergraduate Change of Program</a></li>`
-                                        `<li><a href="http://www.ndnu.edu/academics/files/2013/06/authorization-to-release-information-to-a-third-party.pdf">Authorization Info Release</a></li>`
-                                    `</ul>`
-                                `</li>`
+`<a href="#" class="dropdown-sublink">Student Forms<span class="caret"></span></a>`
+`<ul class="dropdown-menu">`
+`<li><a href="http://www.ndnu.edu/human-resources/files/2013/01/employee-handbook.pdf">Employee Handbook</a></li>`
+`<li><a href="http://www.ndnu.edu/human-resources/files/2013/01/faculty-handbook-part-1.pdf">Faculty Handbook</a</li>`
+`<li><a href="http://www.ndnu.edu/human-resources/files/2013/01/part-time-faculty-guidebook.pdf">Part Time Faculty Handbook</a></li>`
+`<li><a href="http://www.ndnu.edu/human-resources/files/2013/01/governance-handbook.pdf">Governance Handbook</a></li>`
+`<li><a href="http://www.ndnu.edu/academics/files/2013/06/add-drop-form.pdf">Add or Drop</a></li>`
+`<li><a href="http://www.ndnu.edu/academics/files/2013/06/request-for-administrative-course-withdrawal.pdf">Withdrawal</a></li>`
+`<li><a href="http://www.ndnu.edu/academics/files/2013/06/application-for-ndnu-certificate.pdf">Application NDNU Certificate</a></li>`
+`<li><a href="http://www.ndnu.edu/academics/files/2013/06/change-of-major-form.pdf">Change of Major</a></li>`
+`<li><a href="http://www.ndnu.edu/academics/files/2013/06/student-registration-form.pdf">Student Registration</a></li>`
+`<li><a href="http://www.ndnu.edu/academics/files/2013/06/transcript-request.pdf">Unofficial Transcript Request</a></li>`
+`<li><a href="http://www.ndnu.edu/academics/files/2013/06/undergraduate-change-of-program-form.pdf">Undergraduate Change of Program</a></li>`
+`<li><a href="http://www.ndnu.edu/academics/files/2013/06/authorization-to-release-information-to-a-third-party.pdf">Authorization Info Release</a></li>`
+`</ul>`
+`</li>`
