@@ -15,6 +15,13 @@ List of Project Files:
 * AutoComplete.js- javascript file used for autocomplete function for the search Bar.
 * locationSearch.js- javascript file used to complete searches with the advanced-demo selector.
 
+# Languages Used for the Construction of this Project
+1. HTML
+2. CSS
+3. Javascript
+4. JSON
+5. Mapbox
+
 List of Featured Locations
 1. Academic Success Center
 1. Administration
