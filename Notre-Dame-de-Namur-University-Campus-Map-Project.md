@@ -86,7 +86,7 @@ The main goal of this project was to create a map of the Notre Dame de Namur Uni
     `$("#wrapper").toggleClass("toggled");`
 `}`
 
-Sample JSON function which describes a university location:
+# Sample JSON function which describes a university location:
 
 `    {`
                 `"type": "Feature",`
@@ -104,7 +104,7 @@ Sample JSON function which describes a university location:
                 `}`
             `},`
 
-Sample function which leads to the location being marked on map:
+# Sample function which leads to the location being marked on map:
 function pressBtnCampus() {
         var z = document.getElementById('location5').innerHTML;
 
@@ -118,14 +118,14 @@ function pressBtnCampus() {
         }
     }
 
-An example of the CSS Code used to change the structure and features of the website:
+# An example of the CSS Code used to change the structure and features of the website:
 
 `#navbar-white.navbar-default .navbar-nav>li>ul>li>a:hover{`
     `color:#006699;`
     `background-color:gold; /*Hovering with gold color*/`
 `}`
 
-New additions to the Json file with pictures and videos integrated.
+# New additions to the Json file with pictures and videos integrated.
 
 `{`
                 `"type": "Feature",`
@@ -145,7 +145,7 @@ New additions to the Json file with pictures and videos integrated.
                 `}`
             `}`
 
-Code for showing the buildings on the pictures once one clicks the icon:
+# Code for showing the buildings on the pictures once one clicks the icon:
 
 `else if(x == "New Hall")`
 `{`
@@ -159,7 +159,7 @@ Code for showing the buildings on the pictures once one clicks the icon:
           `.addTo(map);`
 `}`
 
-JSON modification with the video associated with respective buildings.
+# JSON modification with the video associated with respective buildings:
 `var geojson = {`
         `"type": "FeatureCollection",`
         `"features": [`
@@ -184,7 +184,7 @@ JSON modification with the video associated with respective buildings.
                 `}`
             `},`
 
-The functions used for linking the NDNU Map to the Documents:
+# The functions used for linking the NDNU Map to the Documents:
 
 `<li class="dropdown-submenu">`
 `<a href="#" class="dropdown-sublink">Student Forms<span class="caret"></span></a>`
