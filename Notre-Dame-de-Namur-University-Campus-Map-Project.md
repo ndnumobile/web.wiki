@@ -221,3 +221,6 @@ function pressBtnCampus() {
 
 `</ul>`
 `</li>`
+
+# Localization Requirements Met
+The website is compatible with Spanish language using Google Translate.
