@@ -178,6 +178,7 @@ JSON modification with the video associated with respective buildings.
             `},`
 
 The functions used for linking the NDNU Map to the Documents:
+
 `<li class="dropdown-submenu">`
 `<a href="#" class="dropdown-sublink">Student Forms<span class="caret"></span></a>`
 `<ul class="dropdown-menu">`
