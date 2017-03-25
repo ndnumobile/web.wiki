@@ -62,6 +62,48 @@ The main goal of this project was to create a map of the Notre Dame de Namur Uni
 1. Weigand Gallery
 1. Writing Center
 
+# How the Actual Mapbox Program is being used and actually completed:
+
+With the use of a special access token:
+
+`mapboxgl.accessToken = 'pk.eyJ1Ijoic2Vwcm90aHgiLCJhIjoiY2l5Nm55eHFnMDAwMzJ3bXhhYWZiYnpkeCJ9.ahH9UF5cEeZPs32GTdFzCg';`
+
+Then set up bounds for the Mapbox:
+
+`var bounds = [`
+        `[-122.293931, 37.508234], // Southwest coordinates`
+        `[-122.274592, 37.527414]  // Northeast coordinates`
+    `];`
+
+Then set up the variable map box:
+
+`var map = new mapboxgl.Map({`
+        `container: 'map', // container id`
+        `// style: 'mapbox://styles/seprothx/ciypcnvrv000m2rpj08pi5jgy', //stylesheet location for staging 'ndnuZ' mapbox style.`
+        `style: 'mapbox://styles/seprothx/ciz1d7tzs00172rqbzvwq71wp', //map style location for production 'ndnuZ-copy' mapbox style.`
+        `center: [-122.285060, 37.517295], //starting map position.`
+        `zoom: 16.9, // starting zoom`
+        `maxBounds: bounds //sets boundry that the map will pan within.`
+    `});`
+
+Add navigation controls for zoom and reset north. Upper right default position. 
+
+`var nav = new mapboxgl.NavigationControl();`
+`map.addControl(nav, 'bottom-right');`
+
+Function for centering the map in Mapbox:
+
+`var ctrMap = document.getElementById('ctrMapBtn');`
+    `ctrMap.onclick = function(){`
+        `map.flyTo({center: [-122.285060, 37.517295], speed: 0.3, zoom: 16.9, bearing: 0, pitch: 0});`
+        `$("#wrapper").toggleClass("toggled",true);`
+    `}`
+
+Adding of markers to the Mapbox map:
+
+`geojson.features.forEach(function(marker) {`
+`var imgS = marker.properties.icon;`
+
 # Javascript function for the opening of the Welcoming Modal: 
 `openWelcomeModal.onclick = function(){`
     `modalopen.innerHTML = '<div id="modalContent" class="modal-content2 autoModal ">'`
