@@ -2,14 +2,14 @@ Welcome to the web wiki!
 
 # NDNUMobile/Web Project
 
-The main goal of this project was to create a map of the Notre Dame de Namur University at Belmont, California for prospective students and university workers, and such map shall feature icons leading to location descriptions, a list of locations with buttons leading to locations on the university, use of Mapbox to limit the university area covered to certain limits, links to university documents, zoom feature, searching bar. This map would greatly enlighten students and visitors about the locations and features of the university and improve maneuverability. 
+The main goal of this project was to create a map of Notre Dame de Namur University for prospective students and university workers. This map features icons leading to each campus location. Each location features a description, along with visual and audio aids. Other features of this web page include a list of links to each campus location as well as helpful documents and a search bar. This map will assist students and visitors to both orienteer and learn about the locations and features of the university. 
 
 # List of Project Files:
 * MapTest4.html- file containing the basic structure of the NDNU map website in HTML Code.
 * MapTest.css- file containing the color structures and layouts in CSS code for the mapTest4.html file.
 * AutoComplete.css- css stylesheet for the auto-complete feature in the searchBar.
 * Default.css- css stylesheet for setting the structure of the header, footer and modal.
-* MapBox.js- Javascript file containing the functions for finding locations after pressing a button or the searching function is contained which gives you location after typing it in the search bar. Json variable containing the many locations and their respective details is also included.
+* MapBox.js- Javascript file containing functions associated with Mapbox APIs. These functions detail the map utilities.
 * CustomIcons- a directory containing icon images for each location.
 * ModalFunctions.js- javascript file containing functions for closing modals on reset or closing windows. Closes the welcoming modal if the user chooses so, welcome modal is displayed if the person clicks on welcome button.
 * AutoComplete.js- javascript file used for autocomplete function for the search Bar.
@@ -23,44 +23,46 @@ The main goal of this project was to create a map of the Notre Dame de Namur Uni
 5. Mapbox
 
 # List of Featured Locations
-1. Academic Success Center
-1. Administration
-1. Bookstore
-1. Business Office
-1. Cafeteria
-1. Campus Center
-1. Career Services
-1. Center for Spirituality
-1. Counseling and Health Services
-1. Cunningham Chapel Annex
-1. Cuvilly Hall
-1. Dean of Students/Student Affairs
-1. Financial Aid
-1. Gavin Hall
-1. Housing
-1. Human Resources
-1. International Student Office
-1. Julie Billiard Hall
-1. Koret Athletic Field
-1. Library Lawn
-1. Madison Art Center
-1. New Hall
-1. Office of Diversity
-1. Ralston Hall Mansion
-1. Registrar
-1. Sister Dorothy Stang Center
-1. Saint Joseph Hall
-1. Saint Mary's Hall
-1. Student Life and Leadership Office
-1. Tabard Inn
-1. Tube Center
-1. The Apartments
-1. The Carl and Celia Berta Gellert Library
-1. The Quad
-1. Toso Residence (Compiegne)
-1. Walter Gleason Gym
-1. Weigand Gallery
-1. Writing Center
+- Academic Success Center
+- Administration
+- Bookstore
+- Business Office
+- Cafeteria
+- Campanille
+- Campus Center
+- Career Services
+- Center for Spirituality
+- Counseling and Health Services
+- Cunningham Chapel Annex
+- Cuvilly Hall
+- Dean of Students/Student Affairs
+- Financial Aid
+- Gavin Hall
+- Housing
+- Human Resources
+- International Student Office
+- Julie Billiard Hall
+- Koret Athletic Field
+- Library Lawn
+- Madison Art Center
+- New Hall
+- Office of Diversity
+- Ralston Hall Mansion
+- Ralston Hall Annex
+- Registrar
+- Sister Dorothy Stang Center
+- Saint Joseph Hall
+- Saint Mary's Hall
+- Student Life and Leadership Office
+- Tabard Inn
+- Taube Center
+- The Apartments
+- The Carl and Celia Berta Gellert Library
+- The Quad
+- Toso Residences
+- Walter Gleason Gym
+- Weigand Gallery
+- Writing Center
 
 # How the Actual Mapbox Program is being used and actually completed:
 
