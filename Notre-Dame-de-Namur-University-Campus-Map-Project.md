@@ -68,7 +68,7 @@ The main goal of this project was to create a map of Notre Dame de Namur Univers
 
 With the use of a special access token:
 
-`mapboxgl.accessToken = 'pk.eyJ1Ijoic2Vwcm90aHgiLCJhIjoiY2l5Nm55eHFnMDAwMzJ3bXhhYWZiYnpkeCJ9.ahH9UF5cEeZPs32GTdFzCg';`
+`mapboxgl.accessToken = 'Security Key Here';`
 
 Then set up bounds for the Mapbox:
 
